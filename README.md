@@ -6,7 +6,6 @@
 <p align="center">
   <a href="mailto:forhadak@mun.ca">📧 forhadak@mun.ca</a> &nbsp;|&nbsp;
   <a href="https://www.linkedin.com/in/forhad-ahmed-khan-9a1a0522b/">💼 LinkedIn</a> &nbsp;|&nbsp;
-  <a href="https://69eec35f8f99d7b3692713ec--serene-biscotti-2d0f4f.netlify.app/">🌐 Portfolio</a>
 </p>
 
 ---
